@@ -1,0 +1,9 @@
+# Personal routing compilation; domain and IP phases are separate.
+# Original attribution follows; transformations are in rule-decisions.jsonl.
+# UU Remote: observed macOS processes and verified application endpoints.
+# Process rules cover dynamic relay/P2P IPs without bypassing shared IP ranges.
+DOMAIN-SUFFIX,nrd.nie.163.com
+DOMAIN-SUFFIX,uuyc.163.com
+DOMAIN,nrd-ugc.fp.ps.netease.com
+DOMAIN,shence-api.mumu.163.com
+DOMAIN,sigma-a56xxfctlog-a56xxfct.proxima.nie.netease.com
